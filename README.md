@@ -1,5 +1,7 @@
 # testfall
 
+> **Install note (2026-12-03):** this project is not yet published to npm/PyPI. Install directly from GitHub until the first registry release.
+
 **testfall - Advanced developer tool.**
 
 ## Description
@@ -15,9 +17,9 @@ testfall is a professional developer tool providing advanced functionality.
 ## Installation
 
 ```bash
-pip install testfall
+pip install "git+https://github.com/zkzWilliamzhou/testfall.git"
 # or
-npm install testfall
+npm installNone github:zkzWilliamzhou/testfall
 ```
 
 ## Usage
